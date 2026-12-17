@@ -1,5 +1,7 @@
 # GitCompare 🚀 — Open Source Developer Analytics & GitHub Comparison Platform
 
+![WOCS 2026](https://img.shields.io/badge/WOCS-2026-0ea5e9?style=for-the-badge)
+
 GitCompare is a modern, responsive full-stack platform designed to compare developer profiles side-by-side. It parses user public repositories, contribution calendars, streaks, and programming languages to rank developers, award performance badges, compare code repositories, and generate downloadable PDF summaries.
 
 Built specifically for GSSoC contributors, this repository is fully ready for developer collaboration.
@@ -88,3 +90,14 @@ src/
 We welcome all contributions! Please review our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before getting started.
 
 If you are looking for issue ideas, checkout [ISSUES.md](ISSUES.md) which lists over 50 structured developer tasks categorized by difficulty label.
+
+### Winter of Code Social (WOCS) 2026
+This project participates in **Winter of Code Social (WOCS) 2026**:
+- **Register as a contributor:** [https://woc.codesocial.tech](https://woc.codesocial.tech)
+- **Community & Help:** Join the Code Social Discord server and find this project under `#find-a-project`.
+- **Issue Labels:** Eligible WOCS issues use `wocs` paired with one difficulty label:
+  - [`level 1`](https://github.com/Kuldeeep18/gitcompare/issues?q=is%3Aissue+is%3Aopen+label%3Awocs+label%3A%22level+1%22): Beginner-friendly / smaller scoped changes (2 points)
+  - [`level 2`](https://github.com/Kuldeeep18/gitcompare/issues?q=is%3Aissue+is%3Aopen+label%3Awocs+label%3A%22level+2%22): Moderate multi-file changes or logic fixes (5 points)
+  - [`level 3`](https://github.com/Kuldeeep18/gitcompare/issues?q=is%3Aissue+is%3Aopen+label%3Awocs+label%3A%22level+3%22): Complex features, performance or architectural improvements (11 points)
+
+> **Before starting work:** Comment on an unassigned `wocs` issue to ask for it, and wait until the maintainer assigns you. Work on one issue at a time, and link the issue in your PR with `Closes #<number>`.

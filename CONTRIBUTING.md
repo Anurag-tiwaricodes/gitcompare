@@ -18,6 +18,8 @@ We have compiled a long list of future improvements in [ISSUES.md](ISSUES.md) ca
 
 You can also browse the active GitHub Issues tab. Once you find an issue you would like to work on, ask to be assigned by leaving a comment.
 
+**WOCS 2026 contributors:** pick issues labelled `wocs`. Each also carries `level 1` (2 points), `level 2` (5 points) or `level 3` (11 points). Register at [woc.codesocial.tech](https://woc.codesocial.tech) and work on one issue at a time.
+
 ### 2. Local Development Setup
 1. Fork the repository on GitHub.
 2. Clone your fork locally:
